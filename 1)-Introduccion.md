@@ -1,22 +1,58 @@
-# 1. Introducción
+# Plataforma de Gestión de Inventario para un Almacén
 
-## 1.1 Propósito
-Este documento tiene como propósito describir de manera detallada los requisitos funcionales y no funcionales de la **Plataforma de Gestión de Inventario para un Almacén**.  
-Su objetivo es proporcionar una guía clara para el diseño, desarrollo, implementación y mantenimiento del sistema.
+## 1. Introducción
 
-## 1.2 Convenciones del documento
-Los requisitos se identificarán con el prefijo `REQ-` seguido de un número secuencial (por ejemplo, `REQ-01`).  
-Las prioridades se clasificarán como **Alta (A)**, **Media (M)** o **Baja (B)**.  
-Las abreviaturas y términos técnicos utilizados se encuentran definidos en el glosario del documento.
+### 1.1 Propósito
+Esta **Especificación de Requerimientos de Software (SRS)** detalla los requerimientos del sistema **Plataforma de Gestión de Inventario para un Almacén v1.0**.  
+El alcance abarca todas las funciones necesarias para gestionar el inventario de un almacén: registro de productos, control de existencias, movimientos de entrada y salida, gestión de proveedores, alertas automáticas y generación de reportes.  
 
-## 1.3 Audiencia prevista
-Este documento está dirigido al equipo de desarrollo, analistas de sistemas, diseñadores, probadores, administradores del sistema y usuarios clave del almacén.
+Esta SRS describe el sistema completo, no módulos parciales o subsistemas.
 
-## 1.4 Alcance del producto
-La plataforma permitirá registrar, controlar y supervisar el inventario de un almacén mediante una interfaz web.  
-Incluirá control de productos, gestión de entradas y salidas, categorías, proveedores, alertas automáticas por bajo stock, generación de órdenes de compra y reportes exportables en PDF o Excel.  
-También contará con control de usuarios, trazabilidad de acciones y soporte para códigos de barras y fechas de vencimiento.
+---
 
-## 1.5 Referencias
-- IEEE 830-1998 — *Software Requirements Specification*  
-- Guías internas de la organización sobre seguridad de datos
+### 1.2 Convenciones del documento
+Esta SRS sigue la estructura recomendada por la norma **IEEE Std 830-1998**.  
+Los requerimientos se priorizan como **Alta**, **Media** o **Baja**.  
+Las prioridades de los requerimientos de nivel superior se heredan, salvo que se indique lo contrario.  
+
+**Texto en negrita** → términos clave  
+*Cursivas* → acciones del usuario o respuestas del sistema  
+
+---
+
+### 1.3 Audiencia prevista y sugerencias de lectura
+**Destinatarios:**  
+- Desarrolladores  
+- Analistas de sistemas  
+- Gerentes de proyecto  
+- Personal del almacén  
+- Probadores (QA)  
+
+**Lectura sugerida:**  
+- Secciones **1 y 2** → visión general del sistema  
+- **Desarrolladores y QA** → secciones 3 y 4  
+- **Gerentes de proyecto y usuarios** → sección 2  
+
+---
+
+### 1.4 Alcance del producto
+La **Plataforma de Gestión de Inventario para un Almacén** es una aplicación web que permite:  
+
+- Registrar, actualizar y clasificar productos.  
+- Controlar entradas y salidas con trazabilidad de usuarios.  
+- Administrar proveedores y generar órdenes automáticas de compra.  
+- Emitir alertas por bajo stock y generar reportes en PDF o Excel.  
+
+**Beneficios clave:**  
+- Control preciso del inventario y reducción de pérdidas.  
+- Mejora en la eficiencia operativa.  
+- Acceso seguro y centralizado a la información.  
+
+**Objetivo:** Optimizar la gestión del inventario y facilitar la toma de decisiones en tiempo real.
+
+---
+
+### 1.5 Referencias
+- IEEE Std 830-1998 — *Software Requirements Specification*  
+- Wiegers, Karl E. (1999). *Plantilla de Especificación de Requerimientos de Software*. Process Impact.  
+- Guías internas de la organización sobre seguridad de datos y respaldo de información.
