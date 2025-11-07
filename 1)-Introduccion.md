@@ -10,13 +10,27 @@ Esta SRS describe el sistema completo, no módulos parciales o subsistemas.
 
 ---
 
-### 1.2 Convenciones del documento
-Esta SRS sigue la estructura recomendada por la norma **IEEE Std 830-1998**.  
-Los requerimientos se priorizan como **Alta**, **Media** o **Baja**.  
-Las prioridades de los requerimientos de nivel superior se heredan, salvo que se indique lo contrario.  
+## 1.2 Convenciones del Documento
 
-**Texto en negrita** → términos clave  
-*Cursivas* → acciones del usuario o respuestas del sistema  
+Este documento sigue las directrices establecidas por la norma **IEEE Std 830-1998**, que define el formato y contenido de las Especificaciones de Requerimientos de Software (SRS).  
+La estructura, terminología y formato utilizados buscan mantener claridad, consistencia y trazabilidad en la descripción de los requerimientos del sistema.
+
+Las convenciones aplicadas en este documento son las siguientes:
+
+- **Negrita**: se utiliza para resaltar términos clave, nombres de módulos o componentes del sistema, y conceptos de especial relevancia técnica.  
+- *Cursiva*: se emplea para destacar acciones del usuario, comportamientos esperados del sistema o ejemplos descriptivos.  
+- `Código o Comandos`: se usa para representar etiquetas, identificadores, nombres de variables o fragmentos de código.  
+- Los **requerimientos funcionales** están identificados con el prefijo **RF-XX**, donde *XX* corresponde a un número secuencial.  
+- Los **requerimientos no funcionales** están identificados con el prefijo **RNF-XX**.  
+- Las **historias de usuario (HU-XX)** representan funcionalidades descritas desde la perspectiva del usuario final y se enlazan con los requerimientos funcionales correspondientes.  
+- Las **prioridades** de los requerimientos se clasifican como:
+  - **Alta:** esenciales para el funcionamiento del sistema y deben implementarse en la primera versión.  
+  - **Media:** necesarias para la operación óptima, pero pueden desarrollarse en una segunda fase.  
+  - **Baja:** complementarias o de valor agregado, sin afectar la operatividad básica del sistema.
+
+El formato del documento busca mantener una lectura uniforme y profesional, de manera que los **desarrolladores**, **analistas**, **probadores** y **stakeholders** puedan interpretar los requerimientos de forma precisa.  
+Asimismo, cada requerimiento o historia de usuario está documentado con su **ID**, **prioridad**, **descripción**, **criterios de aceptación** y **beneficio esperado**, asegurando su trazabilidad a lo largo del ciclo de vida del proyecto.
+
 
 ---
 
