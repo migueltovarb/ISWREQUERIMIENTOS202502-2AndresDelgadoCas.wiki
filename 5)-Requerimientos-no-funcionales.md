@@ -129,7 +129,7 @@
 
 | ID | Calidad | Versión | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida |
 |----|---------|---------|---------|----------|------------|-----------|-----------|--------|
-| EC-B01 | Backup | 1.0 | Sistema | Ejecución programada | Script Python | Mantenimiento | Copia segura | Backup diario |
+| EC-B01 | Backup | 1.0 | Sistema | Ejecución programada | Script Python | Mantenimiento | Copia segura | Backup diario / 24 horas |
 
 ---
 
