@@ -40,6 +40,16 @@
 
 ---
 
+### Tabla 5.3.2 — Tecnologías Prohibidas
+
+| Categoría | Tecnología | Razón de Prohibición |
+|-----------|------------|----------------------|
+| Frontend | React, Vue, Angular | No se permite SPA; solo server-side |
+| Frontend | Librerías JS de UI | Restricción arquitectónica |
+| Backend | Node.js, PHP, Ruby | Stack limitado a Python |
+| BD NoSQL | MongoDB, Firebase, Redis | Solo bases de datos relacionales |
+| APIs externas | REST no autorizadas | Minimizar dependencias |
+| Servicios | Microservicios | Arquitectura monolítica requerida |
 
 ---
 
@@ -129,7 +139,7 @@
 
 | ID | Calidad | Versión | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida |
 |----|---------|---------|---------|----------|------------|-----------|-----------|--------|
-| EC-B01 | Backup | 1.0 | Sistema | Ejecución programada | Script Python | Mantenimiento | Copia segura | Backup diario / 24 horas |
+| EC-B01 | Backup | 1.0 | Sistema | Ejecución programada | Script Python | Mantenimiento | Copia segura | Backup diario |
 
 ---
 
